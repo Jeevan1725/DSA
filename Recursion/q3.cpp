@@ -1,7 +1,7 @@
 // // Print all numbers from 1 to n using recursion. 
 
-// #include<iostream>
-// using namespace std;
+#include<iostream>
+using namespace std;
 
 // void num(int i,int n){
 //     if(i!=n){
@@ -17,22 +17,36 @@
 
 // }
 
-#include <iostream>
-using namespace std;
+// #include <iostream>
+// using namespace std;
 
-void printNumbers(int n) {
-    if (n == 0)
-        return;
+// void printNumbers(int n) {
+//     if (n == 0)
+//         return;
 
-    printNumbers(n - 1);
-    cout << n << " ";
+//     printNumbers(n - 1);
+//     cout << n << " ";
+// }
+
+// int main() {
+//     int n;
+//     cout << "Enter n: ";
+//     cin >> n;
+
+//     printNumbers(n);
+//     return 0;
+// }
+
+void full(int i,int n){
+    if(i>n)return;
+    else{
+        cout<<i<<" ";
+        i++;
+        full(i,n);
+
+    }
+
 }
-
-int main() {
-    int n;
-    cout << "Enter n: ";
-    cin >> n;
-
-    printNumbers(n);
-    return 0;
+int main(){
+    full(1,23);
 }
