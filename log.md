@@ -17,3 +17,4 @@
 - 2026-12-06 Practiced DSA
 - 2026-12-07 Practiced DSA
 - 2026-12-08 Practiced DSA
+- 2026-12-09 Practiced DSA
